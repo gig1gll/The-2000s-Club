@@ -43,11 +43,57 @@
 
 
   <!-- Menú desplegable móvil. En escritorio se utiliza la navegación superior. -->
-  <nav class="mobile-nav" id="menu-principal" aria-label="Menú móvil" hidden>
+  <nav class="mobile-nav" id="menu-principal" aria-label="Galeria móvil" hidden>
     <a href="#The2000sClub">Inicio</a>
     <a href="#galeria">Galería</a>
     <a href="#contacto">Contacto</a>
   </nav>
+
+  <!--SECCIÓN PRINCIPAL-->
+
+  <!--hero va ser un carrusel de imágenes-->
+
+  <main id="inicio-hero">
+    <!--imicio de la seccion del carrusel-->
+    <section id="galeria" class="carousel-section container">
+      <h2>Moda a la antigua</h2>
+
+
+      <div class="carousel" id="carousel">
+        <div class="carousel-track" id="carouselTrack">
+
+          <!--imagen 1 carrusel-->
+          <div class="carousel-slide">
+            <img src="img/HERO1.jpg" alt="Low rise">
+            <p class="carousel-caption">             Moda Y2K, actitud única.            </p>
+          </div>
+
+           <!--imagen 2 carrusel-->
+          <div class="carousel-slide">
+            <img src="img/HERO3.jpg" alt="MODA ATREVIDA">
+            <p class="carousel-caption">            Revive los 2000s con estilo.           </p>
+          </div>
+
+            <!--imagen 3 carrusel-->
+          <div class="carousel-slide">
+            <img src="img/HERO2.jpg" alt="Pop">
+            <p class="carousel-caption">            Brillo, nostalgia y mucho estilo.           </p>
+          </div>
+
+
+    
+
+
+        <button class="carousel-btn prev" id="carouselPrev" aria-label="Anterior">&#10094;</button>
+        <button class="carousel-btn next" id="carouselNext" aria-label="Siguiente">&#10095;</button>
+
+
+        <div class="carousel-dots" id="carouselDots"></div>
+     
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
 </body>
 
 

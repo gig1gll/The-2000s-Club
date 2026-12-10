@@ -7,14 +7,15 @@
 <head>
   <!--Meta datos-->
   <meta charset="UTF-8">
-  <meta name="description" content="Este desarrollo web es una tienda en linea de alimentos de una cafeteria">
-  <meta name="author" content="Fatima Segura">
+  <meta name="description" content="Este desarrollo web es una tienda en linea de ropa con estilo de los 2000s">
+  <meta name="author" content="Giselle Gonzalez">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <!--título de la página, como aparece en el navegador-->
     <title>ropa | The 2000s Club</title>
 
   <!--enlaces para las apis y tipográfias-->
 <link href="https://fonts.googleapis.com/css2?family=Jacquard+24+Charted&family=Special+Elite&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
   <!--enlace a la hoja de estilo / CSS-->
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -54,7 +55,7 @@
   <!--hero va ser un carrusel de imágenes-->
 
   <main id="inicio-hero">
-    <!--imicio de la seccion del carrusel-->
+    <!--inicio de la seccion del carrusel-->
     <section id="galeria" class="carousel-section container">
       <h2>Moda a la antigua</h2>
 
@@ -91,8 +92,93 @@
         <div class="carousel-dots" id="carouselDots"></div>
      
     </section>
+
+<!-- SECCIÓN DE LOS PRODUCTOS -->
+<section id="catalogo" class="catalogo-The2000sclub">
+    <div class="container">
+        <div class="section-catalogoThe2000sClub">
+            <h2>CATALOGO</h2>
+            <p>Elige una prenda hazla única.</p>
+        </div>
+    </div>
+
+<!--CONTAINER DE LAS PRENDAS-->    
+<div class="category-bar" role="tablist" aria-label="Categorías de productos">
+        <button class="category-pill is-active" type="button" data-category="todos" role="tab" aria-selected="true">
+          <i class="fa-solid fa-star" aria-hidden="true"></i> Todos
+        </button>
+        <button class="category-pill" type="button" data-category="blusas" role="tab" aria-selected="false">
+          <i class="fa-solid fa-shirt" aria-hidden="true"></i> Blusas
+        </button>
+        <button class="category-pill" type="button" data-category="pantalones" role="tab" aria-selected="false">
+          <i class="fa-solid fa-person-dress" aria-hidden="true"></i> Pantalones
+        </button>
+        <button class="category-pill" type="button" data-category="calzado" role="tab" aria-selected="false">
+          <i class="fa-solid fa-shoe-prints" aria-hidden="true"></i> Calzado
+        </button>
+      </div>
+
+
+</section>
+
+<!--CARRITO DE COMPRAS-->
+
+<!--PROMOCIONES-->    
+
+
+<!--FOTOS DE COMO INICIAMOS Y COMO VAMOS-->
+
   </main>
 
+ <!--======SECCIÓN DEL FOOTER======-->
+  <footer class="footer-The2000sClub" id="contacto">
+  <!--logo para el footer-->
+  <div class="container footer-grid">
+    <!--logo-->
+    <div class="footer-logo">
+      <img src="img/LOGO.png" alt="Logo The 2000s Club" width="50" height="50"/>
+    </div>
+
+
+
+     <!-- Enlaces -->
+    <div class="footer-links">
+      <div class="footer-col">
+        <h4>NOSOTROS</h4>
+        <ul>
+          <li><a href="#">pendiente</a></li> <!--pendiente enlazarlo-->
+          <li><a href="https://maps.app.goo.gl/NB31Xed1dMS3nvWE6" target="_blank" rel="noopener noreferrer">Ubicación</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+<!-- Redes sociales -->
+  <div class="footer-social">
+    <div class="container social-icons">
+      <a href="https://www.instagram.com/o.juareezz/" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+     
+    </div>
+  </div>
+
+
+  <!--COPYRIGHT-->
+   <div class="footer-bottom">
+      <div class="container">&copy; <span id="anio"></span> The 2000s Club</div>
+    </div>
+
+
+
+
+
+
+
+
+  </div>
+  </footer>
+  <!--Enlace externo del js para iconos-->
+<script src="https://kit.fontawesome.com/a2b5e6b6a7.js" crossorigin="anonymous"></script>
+  <!-- Enlace externo del js de mi carrito -->
   <script src="js/script.js"></script>
 </body>
 
